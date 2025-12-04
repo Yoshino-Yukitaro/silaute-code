@@ -90,7 +90,7 @@ silaute-code/
 
 ## Requirements
 
-- [Bun](https://bun.sh) v1.2.22 or later
+- [Bun](https://bun.sh) v1.3 or later
 - [Claude Code](https://claude.com/claude-code) CLI installed and available in PATH
 
 ## License

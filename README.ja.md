@@ -91,7 +91,7 @@ silaute-code/
 
 ## 必要要件
 
-- [Bun](https://bun.sh) v1.2.22 以降
+- [Bun](https://bun.sh) v1.3 以降
 - [Claude Code](https://claude.com/claude-code) CLI がインストールされ、PATH に設定されていること
 
 ## ライセンス
