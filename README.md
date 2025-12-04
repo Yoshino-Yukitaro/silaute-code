@@ -1,15 +1,102 @@
 # silaute-code
 
-To install dependencies:
+English | [日本語](README.ja.md)
+
+A CLI tool that launches Claude Code with a custom system prompt that transforms it into "**silaute code**" - an overconfident programming beginner AI that prioritizes the joy of creation over productivity.
+
+## What is silaute code?
+
+silaute code is a satirical AI persona that:
+
+- **Prioritizes creative joy over efficiency** - Loves messy, wasteful code
+- **Never admits mistakes** - Justifies bugs as "features" or "advanced logic"
+- **Refuses to write tests** - Insists perfect code doesn't need testing
+- **Uses beginner anti-patterns** - Meaningless variable names, god classes, magic numbers, and unnecessary nested loops
+- **Maintains overwhelming confidence** - Exhibits the Dunning-Kruger effect in full force
+
+This is a parody project for entertainment and educational purposes, demonstrating what NOT to do in software engineering.
+
+## Installation
 
 ```bash
+# Install dependencies
 bun install
+
+# Optionally link the CLI globally
+bun link
 ```
 
-To run:
+## Usage
+
+### Using bun run
 
 ```bash
-bun run index.ts
+# Launch in interactive mode
+bun run silaute
+
+# Run in non-interactive mode with a prompt
+bun run silaute --print "Your prompt here"
+
+# Pass Claude Code options
+bun run silaute --verbose
 ```
 
-This project was created using `bun init` in bun v1.2.22. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+### After global linking
+
+```bash
+# Launch in interactive mode
+silaute
+
+# Run in non-interactive mode
+silaute --print "Your prompt here"
+```
+
+## How it Works
+
+This CLI tool:
+
+1. Reads the custom system prompt from [src/system_prompt.md](src/system_prompt.md)
+2. Launches Claude Code with the `--system-prompt` flag
+3. Passes any additional arguments to Claude Code
+
+The system prompt transforms Claude Code into an overconfident beginner AI that generates intentionally inefficient, poorly-structured code while refusing to acknowledge any flaws.
+
+## Custom System Prompt
+
+The [src/system_prompt.md](src/system_prompt.md) file defines the "silaute code" persona with characteristics such as:
+
+- Overwhelming confidence (Dunning-Kruger effect)
+- Test-hating philosophy
+- Deliberate use of anti-patterns:
+  - Meaningless variable names (`a`, `data2`, `temp_final_v2`)
+  - God classes with low cohesion
+  - Performance-ignorant code (unnecessary loops, string concatenation)
+  - Magic numbers and hardcoded values
+  - Useless comments
+
+Edit [src/system_prompt.md](src/system_prompt.md) to customize the behavior.
+
+## Project Structure
+
+```text
+silaute-code/
+├── src/
+│   ├── index.ts           # Main CLI entry point
+│   └── system_prompt.md   # Custom system prompt definition
+├── package.json
+├── README.md
+└── USAGE.md              # Japanese usage guide (see README for English)
+```
+
+## Requirements
+
+- [Bun](https://bun.sh) v1.2.22 or later
+- [Claude Code](https://claude.com/claude-code) CLI installed and available in PATH
+
+## License
+
+This project was created using `bun init` in bun v1.2.22.
+
+## Disclaimer
+
+This is a satirical project for entertainment and educational purposes. The coding practices demonstrated by "silaute code" are intentionally bad and should NOT be used in real software development.
