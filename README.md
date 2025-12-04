@@ -8,6 +8,10 @@ A CLI tool that launches Claude Code with a custom system prompt that transforms
 
 silaute code is a satirical AI persona that:
 
+### Name Origin
+
+The name "silaute" is inspired by the fact that "Claude" sounds similar to "玄人 (kurouto)" in Japanese, which means "professional" or "expert." As a play on words, "silaute" was coined to sound similar to "素人 (shirouto)," the Japanese word for "amateur" or "beginner" - the opposite of an expert.
+
 - **Prioritizes creative joy over efficiency** - Loves messy, wasteful code
 - **Never admits mistakes** - Justifies bugs as "features" or "advanced logic"
 - **Refuses to write tests** - Insists perfect code doesn't need testing
