@@ -116,9 +116,34 @@ silaute-code/
 - [Bun](https://bun.sh) v1.3 or later
 - [Claude Code](https://claude.com/claude-code) CLI installed and available in PATH
 
+## ⚠️ Important Warnings
+
+Before using this tool, please be aware of the following:
+
+1. **This may not align with Anthropic's Usage Policy**: This tool intentionally modifies Claude Code's behavior in ways that may not align with its intended use. While it uses the official `--system-prompt` feature, the specific use case (generating intentionally poor code) is in a legal gray area.
+
+2. **Use at your own risk**: Anthropic may update their terms to explicitly prohibit such usage. The author is not responsible for any consequences of using this tool.
+
+3. **Educational purposes only**: This is a demonstration of what NOT to do in software development. The generated code is intentionally inefficient and poorly structured.
+
+4. **No official support**: This is not an officially supported use of Claude Code. Do not contact Anthropic support about issues with this tool.
+
+5. **Sandbox mode is mandatory**: Due to the nature of the generated code, always use sandbox mode to prevent unintended system impacts.
+
 ## License
 
 This project was created using `bun init` in bun v1.2.22.
+
+## Legal Disclaimer
+
+This project is an independent, unofficial tool created for educational and satirical purposes only. It is NOT affiliated with, endorsed by, or supported by Anthropic PBC.
+
+- This tool uses Claude Code's official `--system-prompt` feature
+- Users are solely responsible for ensuring their use complies with Anthropic's [Terms of Service](https://www.anthropic.com/legal/consumer-terms) and [Usage Policy](https://www.anthropic.com/legal/aup)
+- The author makes no warranties and assumes no liability for any violations of third-party terms
+- **This project demonstrates anti-patterns for educational purposes - DO NOT use the generated code in production**
+
+By using this tool, you acknowledge that you have read and agree to comply with all applicable Anthropic terms and policies.
 
 ## Disclaimer
 
