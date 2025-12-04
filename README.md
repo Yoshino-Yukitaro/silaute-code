@@ -51,6 +51,25 @@ silaute
 silaute --print "Your prompt here"
 ```
 
+### ⚠️ Important: Enable Sandbox Mode
+
+**After running silaute code, you MUST enable sandbox mode.**
+
+Since silaute code intentionally generates inefficient and poorly-structured code, we strongly recommend running it in sandbox mode to prevent unexpected file operations and system impacts.
+
+```bash
+# After launching silaute code, run this command in the chat
+/sandbox
+```
+
+Alternatively, you can enable sandbox mode at launch:
+
+```bash
+silaute --sandbox
+```
+
+For more details about sandbox mode, see the [Claude Code documentation](https://code.claude.com/docs/en/sandboxing).
+
 ## How it Works
 
 This CLI tool:

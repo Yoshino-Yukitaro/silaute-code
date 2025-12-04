@@ -51,6 +51,25 @@ silaute
 silaute --print "プロンプトをここに入力"
 ```
 
+### ⚠️ 重要：Sandbox Mode を有効化してください
+
+**silaute code の実行後は、必ず sandbox mode を有効化してください。**
+
+silaute code は意図的に非効率で構造の悪いコードを生成するため、予期しないファイル操作やシステムへの影響を防ぐため、sandbox mode での実行を強く推奨します。
+
+```bash
+# silaute code 起動後、チャットで以下のコマンドを実行
+/sandbox
+```
+
+または、起動時に sandbox mode を有効にすることもできます：
+
+```bash
+silaute --sandbox
+```
+
+sandbox mode の詳細については、[Claude Code のドキュメント](https://code.claude.com/docs/en/sandboxing)を参照してください。
+
 ## 仕組み
 
 この CLI ツールは以下の処理を行います：
