@@ -3,6 +3,12 @@
   "module": "src/index.ts",
   "type": "module",
   "private": true,
+  "bin": {
+    "silaute": "./src/index.ts"
+  },
+  "scripts": {
+    "silaute": "bun run src/index.ts"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
